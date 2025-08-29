@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Siddaraju N - Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f4f4f4;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      animation: popIn 1s ease-in-out;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 32px;
+      color: #ff5722;
+      margin-top: 15px;
+      animation: slideDown 1s ease-out;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 5px;
+      color: #333;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #444;
+    }
+
+    p {
+      margin: 10px 0;
+      padding: 0 20px;
+    }
+
+    ul {
+      list-style-type: disc;
+      text-align: left;
+      padding-left: 30%;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="siddaraju.jpg" alt="Siddaraju N Photo" />
+    <h1>Hello, I'm Siddaraju N</h1>
+    <h2>Web Developer | Learner | Explorer</h2>
+
+    <h3>About Me</h3>
+    <p>
+      I am a passionate learner, currently exploring web development through
+      the <strong>Naan Mudhalvan</strong> program. I enjoy building websites
+      and improving my skills every day.
+    </p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Basic JavaScript</li>
+    </ul>
+
+    <h3>Hobbies</h3>
+    <ul>
+      <li>Listening music</li>
+      <li>Playing Cricket</li>
+      <li>Playing video games</li>
+    </ul>
+
+    <h3>Contact</h3>
+    <p>Email: siddarajusiddu5432@gmail.com</p>
+    <p>Phone: 9080627631</p>
+  </div>
+</body>
+</html>
